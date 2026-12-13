@@ -1,7 +1,7 @@
 diff -ur open5gs.orig/configs/meson.build open5gs/configs/meson.build
---- open5gs.orig/configs/meson.build	2026-10-10 17:37:57.849003075 +0900
-+++ open5gs/configs/meson.build	2026-10-10 17:36:57.156924411 +0900
-@@ -25,36 +25,7 @@
+--- open5gs.orig/configs/meson.build    2026-12-13 07:06:46.757565772 +0900
++++ open5gs/configs/meson.build 2026-12-13 07:10:57.442584632 +0900
+@@ -25,35 +25,7 @@
  build_configs_dir = join_paths(open5gs_build_dir, 'configs')
  conf_data.set('build_configs_dir', build_configs_dir)
  
@@ -13,7 +13,6 @@ diff -ur open5gs.orig/configs/meson.build open5gs/configs/meson.build
 -example_conf = '''
 -    sample.yaml
 -    attach.yaml
--    dns.yaml
 -    310014.yaml
 -    csfb.yaml
 -    volte.yaml
@@ -127,9 +126,9 @@ diff -ur open5gs.orig/lib/meson.build open5gs/lib/meson.build
  subdir('pfcp')
 -subdir('sbi')
 diff -ur open5gs.orig/meson.build open5gs/meson.build
---- open5gs.orig/meson.build	2026-10-10 17:37:58.790009947 +0900
-+++ open5gs/meson.build	2026-10-10 17:38:35.679358552 +0900
-@@ -124,9 +124,8 @@
+--- open5gs.orig/meson.build    2026-12-13 07:06:26.430391364 +0900
++++ open5gs/meson.build 2026-12-13 07:06:46.758565776 +0900
+@@ -132,9 +132,8 @@
  subdir('configs')
  subdir('lib')
  subdir('src')
